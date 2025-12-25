@@ -1,0 +1,19 @@
+{
+  "Products": [
+    
+    {
+      "id": "1",
+      "productName": "pen",
+      "price": "10",
+      "description": "black",
+      "isAvailable": false
+    },
+    {
+      "id": "1",
+      "Name": "pen",
+      "price": "20",
+      "description": "white",
+      "isAvailable": false
+    }
+  ]
+}
